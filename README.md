@@ -14,7 +14,7 @@ Full-stack developer building web apps, kiosk systems & developer tools.
 
 ![online](https://img.shields.io/badge/online-coding-7EC8E3?style=flat-square&labelColor=E1F5FE)
 
-[🌐 Portfolio](https://xdfkenny.dpdns.org) &nbsp;·&nbsp; [🐙 GitHub](https://github.com/xdfkenny) &nbsp;·&nbsp; [✉️ Email](mailto:xdfkenny@gmail.com)
+[🌐 Portfolio](https://xdfke.me) &nbsp;·&nbsp; [🐙 GitHub](https://github.com/xdfkenny) &nbsp;·&nbsp; [✉️ Email](mailto:xdfkenny@gmail.com)
 
 </div>
 
@@ -27,7 +27,7 @@ Full-stack developer building web apps, kiosk systems & developer tools.
 *A small collection of experiments, tools & applications~*
 
 ![platform](https://img.shields.io/badge/-PLATFORM-4A9ECF?style=flat-square)<br/>
-**[Astra-System](https://github.com/xdfkenny/Astra-System)**<br/>
+**[Astra-System](https://github.com/AdAstraORG/Astra-System)**<br/>
 Production-grade, offline-first automated self-checkout platform with 48h offline resilience and P2P mesh sync.
 
 ![kiosk](https://img.shields.io/badge/-KIOSK-4A9ECF?style=flat-square)<br/>
@@ -36,14 +36,14 @@ Nuxt 3 kiosk app with face recognition, admin ops, and P2P cache sharing.
 
 ![portal](https://img.shields.io/badge/-PORTAL-4A9ECF?style=flat-square)<br/>
 **[CICMUN Delegate Portal](https://github.com/xdfkenny/CICMUN)**<br/>
-Conference portal for CICMUN 2026 built with Nuxt 4 & Tailwind CSS 4.
+Conference portal for CICMUN 2026-27 built with Nuxt 4 & Tailwind CSS 4.
 
 ![modules](https://img.shields.io/badge/-MODULES-4A9ECF?style=flat-square)<br/>
-**[xdfkenny Sora Modules](https://github.com/xdfkenny/xdfkenny-sora-modules)**<br/>
-Anime streaming modules.
+**[Sora Modules](https://github.com/xdfkenny/Sora-Modules)**<br/>
+Streaming modules for anime, movies, manga & novels (Sora, Luna & Shirox).
 
 ![extension](https://img.shields.io/badge/-EXTENSION-4A9ECF?style=flat-square)<br/>
-**[ALMA Calculator](https://github.com/xdfkenny/Grades-extension)**<br/>
+**[ALMA Calculator](https://github.com/xdfkenny/Alma-Calculator)**<br/>
 Chrome extension for Alma mastery grades and IB GPA calculation.
 
 </div>
@@ -74,8 +74,8 @@ Chrome extension for Alma mastery grades and IB GPA calculation.
 
 *Open to collaboration, weird ideas & ice-cold debugging sessions.*
 
-**[xdfkenny.dpdns.org](https://xdfkenny.dpdns.org)** &nbsp;·&nbsp; [GitHub](https://github.com/xdfkenny) &nbsp;·&nbsp; [Email](mailto:xdfkenny@gmail.com)
+**[xdfke.me](https://xdfke.me)** &nbsp;·&nbsp; [GitHub](https://github.com/xdfkenny) &nbsp;·&nbsp; [Email](mailto:xdfkenny@gmail.com)
 
-<sub>© 2026 xdfkenny &nbsp;·&nbsp; @MixGeekers</sub>
+<sub>© 2026 xdfkenny &nbsp;·&nbsp; @MixGeekers &nbsp;·&nbsp; @AdAstraORG</sub>
 
 </div>
