@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 28" width="900" height="28" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="lineL" gradientUnits="userSpaceOnUse" x1="20" y1="14" x2="418" y2="14">
+      <stop offset="0%" stop-color="#0099FF" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0099FF" stop-opacity="0.48"/>
+    </linearGradient>
+    <linearGradient id="lineR" gradientUnits="userSpaceOnUse" x1="482" y1="14" x2="880" y2="14">
+      <stop offset="0%" stop-color="#0099FF" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#0099FF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="20" y="13.2" width="398" height="1.6" rx="0.8" fill="url(#lineL)"/>
+  <rect x="482" y="13.2" width="398" height="1.6" rx="0.8" fill="url(#lineR)"/>
+  <circle cx="430" cy="14" r="2.2" fill="#7CC2FF"/>
+  <circle cx="470" cy="14" r="2.2" fill="#7CC2FF"/>
+  <g transform="translate(450, 14)" fill="none" stroke="#0074C4" stroke-width="1.6" stroke-linecap="round">
+    <line x1="0" y1="-9" x2="0" y2="9"/>
+    <line x1="-7.8" y1="-4.5" x2="7.8" y2="4.5"/>
+    <line x1="-7.8" y1="4.5" x2="7.8" y2="-4.5"/>
+    <polygon points="0,-4 3.46,-2 3.46,2 0,4 -3.46,2 -3.46,-2" fill="#E8F3FF" stroke="#0099FF" stroke-width="1.2"/>
+  </g>
+</svg>

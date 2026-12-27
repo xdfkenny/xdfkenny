@@ -1,81 +1,109 @@
 <p align="center">
-  <img src="assets/cryo-banner.svg" alt="xdfkenny — Soft Cryo" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cryo-banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/cryo-banner.svg" />
+    <img src="assets/cryo-banner.svg" alt="xdfkenny — Soft Cryo × Airy Sky with Chongyun" width="100%" />
+  </picture>
 </p>
 
 <div align="center">
 
-### ❄️ Hello there~!
+> *"Calm spirit, clean commits — building web apps, kiosks, and tiny tools that just work."*
 
-**xdfkenny** &nbsp;·&nbsp; he/him &nbsp;·&nbsp; *IB student*
-
-> *hello, im just a random here*
-
-Full-stack developer building web apps, kiosk systems & developer tools.
-
-![online](https://img.shields.io/badge/online-coding-7EC8E3?style=flat-square&labelColor=E1F5FE)
-
-[🌐 Portfolio](https://xdfke.me) &nbsp;·&nbsp; [🐙 GitHub](https://github.com/xdfkenny) &nbsp;·&nbsp; [✉️ Email](mailto:xdfkenny@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-xdfke.me-0099FF?style=for-the-badge&labelColor=091C2F&logo=googlechrome&logoColor=white)](https://xdfke.me)
+[![GitHub](https://img.shields.io/badge/GitHub-xdfkenny-517AA3?style=for-the-badge&labelColor=091C2F&logo=github&logoColor=white)](https://github.com/xdfkenny)
+[![Email](https://img.shields.io/badge/Email-Say_hello-0099FF?style=for-the-badge&labelColor=091C2F&logo=gmail&logoColor=white)](mailto:xdfkenny@gmail.com)
 
 </div>
 
----
+<br/>
+
+<table>
+  <tr>
+    <td width="24%" align="center" valign="middle">
+      <img src="assets/chongyun/sticker-happy.png" alt="Happy chibi Chongyun by @_Bugie_" width="148" /><br/>
+      <sub>by @_Bugie_</sub>
+    </td>
+    <td width="76%" valign="middle">
+      <h2>Cold code. <em>Warm heart~</em></h2>
+      <p>
+        Hey! I'm <strong>xdfkenny</strong> — a full-stack developer and IB student building at the intersection of
+        <strong>automation</strong>, <strong>media</strong>, and <strong>web technologies</strong>. From offline-first
+        self-checkout kiosks and conference portals to developer tools and browser extensions, I like shipping
+        things that feel crisp and reliable.
+      </p>
+      <ul>
+        <li>❄ Currently building with <strong><a href="https://github.com/MixGeekers">@MixGeekers</a></strong> and <strong><a href="https://github.com/AdAstraORG">@AdAstraORG</a></strong></li>
+        <li>✦ Daily tools: <strong>TypeScript</strong>, <strong>Vue / Nuxt</strong>, <strong>Astro</strong>, <strong>Go</strong>, <strong>Rust</strong> &amp; <strong>Python</strong></li>
+        <li>🧊 Always up for fun experiments, clean UI &amp; late-night debugging</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="assets/cryo-divider.svg" alt="" width="100%" />
+</p>
+
+## Toolbox
 
 <div align="center">
 
-### 🔹 Selected Work
-
-*A small collection of experiments, tools & applications~*
-
-![platform](https://img.shields.io/badge/-PLATFORM-4A9ECF?style=flat-square)<br/>
-**[Astra-System](https://github.com/AdAstraORG/Astra-System)**<br/>
-Offline-first self-checkout kiosk platform built to stay running up to 48h without internet, syncing across kiosks over a P2P mesh.
-
-![kiosk](https://img.shields.io/badge/-KIOSK-4A9ECF?style=flat-square)<br/>
-**[Self-Service Cafeteria](https://github.com/xdfkenny/selfservice-cafeteria)**<br/>
-Nuxt 3 kiosk app with face recognition, admin ops, and P2P cache sharing.
-
-![portal](https://img.shields.io/badge/-PORTAL-4A9ECF?style=flat-square)<br/>
-**[CICMUN Delegate Portal](https://github.com/xdfkenny/CICMUN)**<br/>
-Conference portal for CICMUN 2026-27 built with Nuxt 4 & Tailwind CSS 4.
-
-![modules](https://img.shields.io/badge/-MODULES-4A9ECF?style=flat-square)<br/>
-**[xdfkenny-Modules](https://github.com/xdfkenny/xdfkenny-Modules)**<br/>
-Streaming modules for anime, movies, manga & novels (Sora, Luna & Shirox).
-
-![extension](https://img.shields.io/badge/-EXTENSION-4A9ECF?style=flat-square)<br/>
-**[ALMA Calculator](https://github.com/xdfkenny/Alma-Calculator)**<br/>
-Chrome extension for Alma mastery grades and IB GPA calculation.
+![TypeScript](https://img.shields.io/badge/TypeScript-0074C4?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-0074C4?style=flat-square&logo=javascript&logoColor=white)
+![Vue](https://img.shields.io/badge/Vue-0099FF?style=flat-square&logo=vuedotjs&logoColor=white)
+![Nuxt](https://img.shields.io/badge/Nuxt-0099FF?style=flat-square&logo=nuxtdotjs&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-0099FF?style=flat-square&logo=astro&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-517AA3?style=flat-square&logo=nodedotjs&logoColor=white)
+![Go](https://img.shields.io/badge/Go-091C2F?style=flat-square&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-091C2F?style=flat-square&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-517AA3?style=flat-square&logo=python&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0074C4?style=flat-square&logo=tailwindcss&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-517AA3?style=flat-square&logo=postgresql&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-091C2F?style=flat-square&logo=githubactions&logoColor=white)
 
 </div>
 
----
+<br/>
+
+## Stats
+
+<table>
+  <tr>
+    <td width="74%" align="center" valign="middle">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=xdfkenny&show_icons=true&bg_color=0b2239&title_color=f2f8ff&text_color=cbd5e1&icon_color=7cc2ff&border_color=1e4066&border_radius=14&hide_title=false" />
+        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api?username=xdfkenny&show_icons=true&bg_color=f7fafe&title_color=091c2f&text_color=475569&icon_color=0099ff&border_color=cfe3f4&border_radius=14&hide_title=false" />
+        <img src="https://github-readme-stats.shion.dev/api?username=xdfkenny&show_icons=true&bg_color=f7fafe&title_color=091c2f&text_color=475569&icon_color=0099ff&border_color=cfe3f4&border_radius=14" alt="xdfkenny's GitHub Stats" width="100%" />
+      </picture>
+    </td>
+    <td width="26%" align="center" valign="middle">
+      <img src="assets/chongyun/chibi-pprin29-popsicle.png" alt="Chibi Chongyun eating a popsicle by @pprin29" width="145" /><br/>
+      <sub>by @pprin29</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="assets/cryo-divider.svg" alt="" width="100%" />
+</p>
 
 <div align="center">
 
-### 💎 Tech Stack
+<p>
+  <img src="assets/chongyun/chibi-popsicle.png" alt="Chibi Chongyun with popsicle" width="88" />
+  &nbsp;&nbsp;
+  <img src="assets/chongyun/tiny-wakimogu-curious.png" alt="Tiny Chongyun by @wakimogu" width="66" />
+  &nbsp;&nbsp;
+  <img src="assets/chongyun/sticker-hearts.png" alt="Sparkle chibi Chongyun by @_Bugie_" width="84" />
+</p>
 
-![Go](https://img.shields.io/badge/-Go-7EC8E3?style=flat-square)
-![Rust](https://img.shields.io/badge/-Rust-7EC8E3?style=flat-square)
-![TypeScript](https://img.shields.io/badge/-TypeScript-7EC8E3?style=flat-square)
-![JavaScript](https://img.shields.io/badge/-JavaScript-7EC8E3?style=flat-square)
-![Vue](https://img.shields.io/badge/-Vue-7EC8E3?style=flat-square)
-![Nuxt](https://img.shields.io/badge/-Nuxt-7EC8E3?style=flat-square)
-![Node.js](https://img.shields.io/badge/-Node.js-7EC8E3?style=flat-square)
-![Python](https://img.shields.io/badge/-Python-7EC8E3?style=flat-square)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-7EC8E3?style=flat-square)
+### Let's build something *frosty together~!*
 
-</div>
+<sub>Open to collaboration, weird ideas &amp; ice-cold debugging sessions.</sub>
 
----
+**[xdfke.me](https://xdfke.me)** &nbsp;✦&nbsp; **[GitHub](https://github.com/xdfkenny)** &nbsp;✦&nbsp; **[Email](mailto:xdfkenny@gmail.com)**
 
-<div align="center">
-
-❄
-
-*Open to collaboration, weird ideas & ice-cold debugging sessions.*
-
-**[xdfke.me](https://xdfke.me)** &nbsp;·&nbsp; [GitHub](https://github.com/xdfkenny) &nbsp;·&nbsp; [Email](mailto:xdfkenny@gmail.com)
-
-<sub>© 2026 xdfkenny &nbsp;·&nbsp; @MixGeekers &nbsp;·&nbsp; @AdAstraORG</sub>
+<sub>© 2026 xdfkenny · @MixGeekers · @AdAstraORG · Art credits: <strong>@yui_4293</strong> · <strong>@wakimogu</strong> · <strong>@_Bugie_</strong> · <strong>@pprin29</strong> · Chongyun © HoYoverse / Cognosphere ❄</sub>
 
 </div>
