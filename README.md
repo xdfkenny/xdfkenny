@@ -28,7 +28,7 @@ Full-stack developer building web apps, kiosk systems & developer tools.
 
 ![platform](https://img.shields.io/badge/-PLATFORM-4A9ECF?style=flat-square)<br/>
 **[Astra-System](https://github.com/AdAstraORG/Astra-System)**<br/>
-Production-grade, offline-first automated self-checkout platform with 48h offline resilience and P2P mesh sync.
+Offline-first self-checkout kiosk platform built to stay running up to 48h without internet, syncing across kiosks over a P2P mesh.
 
 ![kiosk](https://img.shields.io/badge/-KIOSK-4A9ECF?style=flat-square)<br/>
 **[Self-Service Cafeteria](https://github.com/xdfkenny/selfservice-cafeteria)**<br/>
@@ -39,7 +39,7 @@ Nuxt 3 kiosk app with face recognition, admin ops, and P2P cache sharing.
 Conference portal for CICMUN 2026-27 built with Nuxt 4 & Tailwind CSS 4.
 
 ![modules](https://img.shields.io/badge/-MODULES-4A9ECF?style=flat-square)<br/>
-**[Sora Modules](https://github.com/xdfkenny/Sora-Modules)**<br/>
+**[xdfkenny-Modules](https://github.com/xdfkenny/xdfkenny-Modules)**<br/>
 Streaming modules for anime, movies, manga & novels (Sora, Luna & Shirox).
 
 ![extension](https://img.shields.io/badge/-EXTENSION-4A9ECF?style=flat-square)<br/>
