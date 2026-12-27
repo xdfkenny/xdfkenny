@@ -71,17 +71,17 @@
 
 ## Stats
 
-<table>
+<table width="100%">
   <tr>
-    <td width="74%" align="center" valign="middle">
+    <td width="76%" align="center" valign="middle">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=xdfkenny&show_icons=true&bg_color=0b2239&title_color=f2f8ff&text_color=cbd5e1&icon_color=7cc2ff&border_color=1e4066&border_radius=14&hide_title=false" />
-        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api?username=xdfkenny&show_icons=true&bg_color=f7fafe&title_color=091c2f&text_color=475569&icon_color=0099ff&border_color=cfe3f4&border_radius=14&hide_title=false" />
-        <img src="https://github-readme-stats.shion.dev/api?username=xdfkenny&show_icons=true&bg_color=f7fafe&title_color=091c2f&text_color=475569&icon_color=0099ff&border_color=cfe3f4&border_radius=14" alt="xdfkenny's GitHub Stats" width="100%" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=xdfkenny&show_icons=true&card_width=600&bg_color=0b2239&title_color=f2f8ff&text_color=cbd5e1&icon_color=7cc2ff&border_color=1e4066&border_radius=14&hide_title=false" />
+        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api?username=xdfkenny&show_icons=true&card_width=600&bg_color=f7fafe&title_color=091c2f&text_color=475569&icon_color=0099ff&border_color=cfe3f4&border_radius=14&hide_title=false" />
+        <img src="https://github-readme-stats.shion.dev/api?username=xdfkenny&show_icons=true&card_width=600&bg_color=f7fafe&title_color=091c2f&text_color=475569&icon_color=0099ff&border_color=cfe3f4&border_radius=14" alt="xdfkenny's GitHub Stats" width="100%" />
       </picture>
     </td>
-    <td width="26%" align="center" valign="middle">
-      <img src="assets/chongyun/chibi-pprin29-popsicle.png" alt="Chibi Chongyun eating a popsicle by @pprin29" width="145" /><br/>
+    <td width="24%" align="center" valign="middle">
+      <img src="assets/chongyun/chibi-pprin29-popsicle.png" alt="Chibi Chongyun eating a popsicle by @pprin29" width="150" /><br/>
       <sub>by @pprin29</sub>
     </td>
   </tr>
