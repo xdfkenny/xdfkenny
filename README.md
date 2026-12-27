@@ -21,20 +21,18 @@
 <table>
   <tr>
     <td width="24%" align="center" valign="middle">
-      <img src="assets/chongyun/sticker-happy.png" alt="Happy chibi Chongyun by @_Bugie_" width="148" /><br/>
-      <sub>by @_Bugie_</sub>
+      <img src="assets/chongyun/sticker-happy.png" alt="Happy chibi Chongyun by @&#95;Bugie&#95;" width="148" /><br/>
+      <sub>by @&#95;Bugie&#95;</sub>
     </td>
     <td width="76%" valign="middle">
       <h2>Cold code. <em>Warm heart~</em></h2>
       <p>
-        Hey! I'm <strong>xdfkenny</strong> — a full-stack developer and IB student building at the intersection of
-        <strong>automation</strong>, <strong>media</strong>, and <strong>web technologies</strong>. From offline-first
-        self-checkout kiosks and conference portals to developer tools and browser extensions, I like shipping
-        things that feel crisp and reliable.
+        Hey! I'm <strong>xdfkenny</strong> — a full-stack dev and IB student who builds offline-first kiosks,
+        conference portals, desktop apps, and whatever fun idea catches my eye next.
       </p>
       <ul>
         <li>❄ Currently building with <strong><a href="https://github.com/MixGeekers">@MixGeekers</a></strong> and <strong><a href="https://github.com/AdAstraORG">@AdAstraORG</a></strong></li>
-        <li>✦ Daily tools: <strong>TypeScript</strong>, <strong>Vue / Nuxt</strong>, <strong>Astro</strong>, <strong>Go</strong>, <strong>Rust</strong> &amp; <strong>Python</strong></li>
+        <li>• Quick jumps: <a href="https://github.com/xdfkenny/xdfkenny-Modules"><strong>xdfkenny-Modules</strong></a> · <a href="https://github.com/xdfkenny/VREM-Client"><strong>VREM-Client</strong></a> · <a href="https://github.com/xdfkenny/CICMUN"><strong>CICMUN</strong></a></li>
         <li>🧊 Always up for fun experiments, clean UI &amp; late-night debugging</li>
       </ul>
     </td>
@@ -49,18 +47,23 @@
 
 <div align="center">
 
-![TypeScript](https://img.shields.io/badge/TypeScript-0074C4?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-0074C4?style=flat-square&logo=javascript&logoColor=white)
-![Vue](https://img.shields.io/badge/Vue-0099FF?style=flat-square&logo=vuedotjs&logoColor=white)
-![Nuxt](https://img.shields.io/badge/Nuxt-0099FF?style=flat-square&logo=nuxtdotjs&logoColor=white)
-![Astro](https://img.shields.io/badge/Astro-0099FF?style=flat-square&logo=astro&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-517AA3?style=flat-square&logo=nodedotjs&logoColor=white)
-![Go](https://img.shields.io/badge/Go-091C2F?style=flat-square&logo=go&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-091C2F?style=flat-square&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-517AA3?style=flat-square&logo=python&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0074C4?style=flat-square&logo=tailwindcss&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-517AA3?style=flat-square&logo=postgresql&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-091C2F?style=flat-square&logo=githubactions&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-0074C4?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-0074C4?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-0099FF?style=flat-square&logo=react&logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/Vue-0099FF?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue" />
+  <img src="https://img.shields.io/badge/Nuxt-0099FF?style=flat-square&logo=nuxtdotjs&logoColor=white" alt="Nuxt" />
+  <img src="https://img.shields.io/badge/Astro-0099FF?style=flat-square&logo=astro&logoColor=white" alt="Astro" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0074C4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <br/>
+  <img src="https://img.shields.io/badge/Node.js-517AA3?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Go-091C2F?style=flat-square&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/Rust-091C2F?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Tauri-517AA3?style=flat-square&logo=tauri&logoColor=white" alt="Tauri" />
+  <img src="https://img.shields.io/badge/Python-517AA3?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/PostgreSQL-517AA3?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-091C2F?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</p>
 
 </div>
 
@@ -95,15 +98,15 @@
   &nbsp;&nbsp;
   <img src="assets/chongyun/tiny-wakimogu-curious.png" alt="Tiny Chongyun by @wakimogu" width="66" />
   &nbsp;&nbsp;
-  <img src="assets/chongyun/sticker-hearts.png" alt="Sparkle chibi Chongyun by @_Bugie_" width="84" />
+  <img src="assets/chongyun/sticker-hearts.png" alt="Sparkle chibi Chongyun by @&#95;Bugie&#95;" width="84" />
 </p>
 
 ### Let's build something *frosty together~!*
 
 <sub>Open to collaboration, weird ideas &amp; ice-cold debugging sessions.</sub>
 
-**[xdfke.me](https://xdfke.me)** &nbsp;✦&nbsp; **[GitHub](https://github.com/xdfkenny)** &nbsp;✦&nbsp; **[Email](mailto:xdfkenny@gmail.com)**
+**[xdfke.me](https://xdfke.me)** &nbsp;·&nbsp; **[GitHub](https://github.com/xdfkenny)** &nbsp;·&nbsp; **[Email](mailto:xdfkenny@gmail.com)**
 
-<sub>© 2026 xdfkenny · @MixGeekers · @AdAstraORG · Art credits: <strong>@yui_4293</strong> · <strong>@wakimogu</strong> · <strong>@_Bugie_</strong> · <strong>@pprin29</strong> · Chongyun © HoYoverse / Cognosphere ❄</sub>
+<sub>© 2026 xdfkenny · @MixGeekers · @AdAstraORG · Art credits: <strong>@yui_4293</strong> · <strong>@wakimogu</strong> · <strong>@&#95;Bugie&#95;</strong> · <strong>@pprin29</strong> · Chongyun © HoYoverse / Cognosphere ❄</sub>
 
 </div>
