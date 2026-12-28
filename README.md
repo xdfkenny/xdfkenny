@@ -8,6 +8,16 @@
 
 <div align="center">
 
+<p>
+  <a href="https://xdfke.me">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/xdfkenny-wordmark-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/xdfkenny-wordmark-light.svg" />
+      <img src="assets/xdfkenny-wordmark-light.svg" alt="xdfkenny · 0907 · xdfke.me · Cryo Portfolio" width="320" />
+    </picture>
+  </a>
+</p>
+
 > *"Calm spirit, clean commits — building web apps, kiosks, and tiny tools that just work."*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-xdfke.me-0099FF?style=for-the-badge&labelColor=091C2F&logo=googlechrome&logoColor=white)](https://xdfke.me)
